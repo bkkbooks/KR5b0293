@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0293/v1
+canonical_location: https://kanripo.org/bkk/KR5b0293/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 黃帝太一八門逆順生死訣
+  identifiers:
+    alt_id:
+    - DZ0588
+  date: '2015-08-29 00:15:48.699104'
+  source:
+    repository: kanripo
+    path: KR5b0293
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0293_000.yaml, hash: 'sha256:f3d5436311cbdd7a3bd741661543300128ce27c6ea674d43002dda8decd38877'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0293_000.markers.yaml, hash: 'sha256:0f33617b9074297293f421a2031b614f0db96098523a02a946c8fdd507711d44'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0293_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 5029
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:a34a02f1f2838f0ccae40aa5391c837cad936b1f1800129f185764bcc6431e7c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

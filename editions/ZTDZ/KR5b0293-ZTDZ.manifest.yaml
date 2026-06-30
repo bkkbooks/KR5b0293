@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0293/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0293/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 黃帝太一八門逆順生死訣
+  date: '2015-08-29 00:15:48.699104'
+  source:
+    repository: kanripo
+    path: KR5b0293
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0293_000-ZTDZ.yaml, hash: 'sha256:64f0f9834c71c95f9620b9ee4a1d10f22e509e51a22190e6a12e65f0ba6d3855'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0293_000-ZTDZ.markers.yaml, hash: 'sha256:e05686bf3a56c963479797fc01e5acb97b6714537cf79d07d16856cdb6a7f067'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0293_SJB_000-100784a
+    span:
+    - body
+    - 0
+    - 5029
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:b5f8fa94bff2ac24f9ed11f508591e32288ccf5cb28570f90cadfd6cb3fd03f8
